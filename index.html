@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PhishGuard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🛡️ PhishGuard</h1>
+<p class="subtitle">URL Threat Scanner</p>
+
+<div class="stats">
+
+<div class="card">
+<h2 id="scans">0</h2>
+<p>Scans Today</p>
+</div>
+
+<div class="card">
+<h2 id="threats">0</h2>
+<p>Threats Found</p>
+</div>
+
+<div class="card">
+<h2 id="safe">0</h2>
+<p>Safe URLs</p>
+</div>
+
+</div>
+
+<div class="scanner">
+
+<input type="text" id="urlInput" placeholder="Enter URL to scan">
+
+<button onclick="scanURL()">SCAN URL</button>
+
+</div>
+
+<div id="resultCard" class="resultCard"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
